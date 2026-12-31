@@ -1,0 +1,258 @@
+[
+    [
+        "Receipt ledger"
+    ],
+    [
+        "Totals as of",
+        "2026-12-31 18:41 UTC"
+    ],
+    [
+        "Waiting for a person",
+        7
+    ],
+    [
+        "Currency",
+        "Receipts booked",
+        "Total booked"
+    ],
+    [
+        "CAD",
+        1,
+        61.89
+    ],
+    [
+        "EUR",
+        1,
+        37.3
+    ],
+    [
+        "GBP",
+        1,
+        452.4
+    ],
+    [
+        "JPY",
+        1,
+        2420
+    ],
+    [
+        "USD",
+        3,
+        148.35
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+        "Status",
+        "Date",
+        "Merchant",
+        "Amount",
+        "Currency",
+        "Tax",
+        "Type",
+        "Receipt no.",
+        "Why it needs review",
+        "File",
+        "Added",
+        "Photo ID"
+    ],
+    [
+        "BOOKED",
+        "2026-12-18",
+        "Blue Finch Coffee",
+        32.2,
+        "USD",
+        2.45,
+        "receipt",
+        "004817",
+        "",
+        "01-coffee-shop-usd.jpg",
+        "2026-12-31 18:40",
+        "P-edf360cba1687bb8"
+    ],
+    [
+        "BOOKED",
+        "2026-12-19",
+        "Café Morgenrot",
+        37.3,
+        "EUR",
+        3.29,
+        "receipt",
+        "20391",
+        "",
+        "02-berlin-cafe-eur.jpg",
+        "2026-12-31 18:40",
+        "P-62dd007d3cb5a528"
+    ],
+    [
+        "BOOKED",
+        "2026-12-14",
+        "Harrow & Pike Print Ltd",
+        452.4,
+        "GBP",
+        75.4,
+        "invoice",
+        "HP-2026-1187",
+        "",
+        "03-uk-invoice-gbp.jpg",
+        "2026-12-31 18:40",
+        "P-2a74ef18bb1e8068"
+    ],
+    [
+        "BOOKED",
+        "2026-12-11",
+        "MAPLE & NAIL HARDWARE",
+        61.89,
+        "CAD",
+        7.12,
+        "receipt",
+        "",
+        "",
+        "04-toronto-hardware-cad-sideways.jpg",
+        "2026-12-31 18:40",
+        "P-7e4699e469d890ae"
+    ],
+    [
+        "BOOKED",
+        "2026-12-09",
+        "Summit Parking Garage",
+        35.75,
+        "USD",
+        "",
+        "form",
+        "EX-0352",
+        "",
+        "05-expense-form-usd.jpg",
+        "2026-12-31 18:40",
+        "P-ff1bc9f458a8c808"
+    ],
+    [
+        "BOOKED",
+        "2026-12-21",
+        "Midori Stationery",
+        2420,
+        "JPY",
+        220,
+        "receipt",
+        "5508",
+        "",
+        "06-tokyo-stationery-jpy.jpg",
+        "2026-12-31 18:40",
+        "P-0e160cb7170d0524"
+    ],
+    [
+        "BOOKED",
+        "2026-12-20",
+        "The Copper Ladle",
+        80.4,
+        "USD",
+        "",
+        "receipt",
+        "Check 3316",
+        "",
+        "07-restaurant-tip-usd.jpg",
+        "2026-12-31 18:40",
+        "P-cbd53d61d4b52236"
+    ],
+    [
+        "NEEDS REVIEW",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "receipt",
+        "",
+        "The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read",
+        "08-too-blurry.jpg",
+        "2026-12-31 18:40",
+        "P-fda1fa2fbd75f2bd"
+    ],
+    [
+        "NEEDS REVIEW",
+        "2026-12-15",
+        "Greenleaf Market",
+        "",
+        "",
+        "",
+        "receipt",
+        "550271",
+        "The currency is missing or cannot be read. The total is missing or cannot be read",
+        "09-total-torn-off.jpg",
+        "2026-12-31 18:40",
+        "P-5110a41bcc37a603"
+    ],
+    [
+        "NEEDS REVIEW",
+        "2026-12-13",
+        "Riverbend Garden Center",
+        "",
+        "USD",
+        "",
+        "receipt",
+        "8841",
+        "The numbers do not add up: items, tax and extras come to 127.15, but the printed total is 172.15. Total as read: 172.15",
+        "10-numbers-do-not-add-up.jpg",
+        "2026-12-31 18:40",
+        "P-a80eb0faf65073c9"
+    ],
+    [
+        "NEEDS REVIEW",
+        "",
+        "Bright Lane Dry Cleaning",
+        "",
+        "USD",
+        "",
+        "receipt",
+        "Ticket 20877",
+        "The date is missing or cannot be read. Total as read: 48.50",
+        "11-date-missing.jpg",
+        "2026-12-31 18:41",
+        "P-3081b50272279893"
+    ],
+    [
+        "NEEDS REVIEW",
+        "",
+        "SUNNY SNACKS",
+        "",
+        "",
+        "",
+        "receipt",
+        "1182",
+        "The date \"03/04/2026 11:15\" could be day/month or month/day. \"$\" is used by more than one country, and the photo does not say which. Total as read: 12.50",
+        "12-which-dollar-which-date.jpg",
+        "2026-12-31 18:41",
+        "P-d638f635f393f280"
+    ],
+    [
+        "NEEDS REVIEW",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "This does not look like a receipt, invoice or expense form",
+        "13-not-a-receipt.jpg",
+        "2026-12-31 18:41",
+        "P-58c67c722177f0b4"
+    ],
+    [
+        "NEEDS REVIEW",
+        "2026-12-18",
+        "Blue Finch Coffee",
+        "",
+        "USD",
+        "",
+        "receipt",
+        "004817",
+        "This looks like a receipt that is already booked (P-edf360cba1687bb8, file 01-coffee-shop-usd.jpg). Total as read: 32.20",
+        "14-coffee-shop-photographed-again.jpg",
+        "2026-12-31 18:41",
+        "P-7330ce4e8bdd1315"
+    ]
+]

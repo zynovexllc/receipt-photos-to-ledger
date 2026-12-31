@@ -1,0 +1,19 @@
+{
+  "about": "What is printed on each made-up receipt, typed in by hand from the drawings, not taken from the AI. 'review' lists words the reason in the sheet must contain.",
+  "photos": {
+    "01-coffee-shop-usd.jpg": { "status": "BOOKED", "date": "2026-12-18", "merchant": "Blue Finch Coffee", "amount": 32.20, "currency": "USD" },
+    "02-berlin-cafe-eur.jpg": { "status": "BOOKED", "date": "2026-12-19", "merchant": "Café Morgenrot", "amount": 37.30, "currency": "EUR" },
+    "03-uk-invoice-gbp.jpg": { "status": "BOOKED", "date": "2026-12-14", "merchant": "Harrow & Pike Print Ltd", "amount": 452.40, "currency": "GBP" },
+    "04-toronto-hardware-cad-sideways.jpg": { "status": "BOOKED", "date": "2026-12-11", "merchant": "MAPLE & NAIL HARDWARE", "amount": 61.89, "currency": "CAD" },
+    "05-expense-form-usd.jpg": { "status": "BOOKED", "date": "2026-12-09", "merchant": "Summit Parking Garage", "amount": 35.75, "currency": "USD" },
+    "06-tokyo-stationery-jpy.jpg": { "status": "BOOKED", "date": "2026-12-21", "merchant": "みどり文具店", "merchant_also_printed": "Midori Stationery", "amount": 2420, "currency": "JPY" },
+    "07-restaurant-tip-usd.jpg": { "status": "BOOKED", "date": "2026-12-20", "merchant": "The Copper Ladle", "amount": 80.40, "currency": "USD" },
+    "08-too-blurry.jpg": { "status": "NEEDS REVIEW", "review": ["cannot be read"] },
+    "09-total-torn-off.jpg": { "status": "NEEDS REVIEW", "review": ["total"] },
+    "10-numbers-do-not-add-up.jpg": { "status": "NEEDS REVIEW", "review": ["do not add up", "127.15", "172.15"] },
+    "11-date-missing.jpg": { "status": "NEEDS REVIEW", "review": ["date is missing"] },
+    "12-which-dollar-which-date.jpg": { "status": "NEEDS REVIEW", "review": ["day/month or month/day", "more than one country"] },
+    "13-not-a-receipt.jpg": { "status": "NEEDS REVIEW", "review": ["not look like a receipt"] },
+    "14-coffee-shop-photographed-again.jpg": { "status": "NEEDS REVIEW", "review": ["already booked"] }
+  }
+}

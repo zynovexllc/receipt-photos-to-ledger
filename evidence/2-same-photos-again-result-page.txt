@@ -1,0 +1,25 @@
+Done: 14 already recorded
+Photo	Result	Details
+01-coffee-shop-usd.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-edf360cba1687bb8, BOOKED). Nothing was added.
+02-berlin-cafe-eur.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-62dd007d3cb5a528, BOOKED). Nothing was added.
+03-uk-invoice-gbp.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-2a74ef18bb1e8068, BOOKED). Nothing was added.
+04-toronto-hardware-cad-sideways.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-7e4699e469d890ae, BOOKED). Nothing was added.
+05-expense-form-usd.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-ff1bc9f458a8c808, BOOKED). Nothing was added.
+06-tokyo-stationery-jpy.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-0e160cb7170d0524, BOOKED). Nothing was added.
+07-restaurant-tip-usd.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-cbd53d61d4b52236, BOOKED). Nothing was added.
+08-too-blurry.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-fda1fa2fbd75f2bd, NEEDS REVIEW). Nothing was added.
+09-total-torn-off.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-5110a41bcc37a603, NEEDS REVIEW). Nothing was added.
+10-numbers-do-not-add-up.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-a80eb0faf65073c9, NEEDS REVIEW). Nothing was added.
+11-date-missing.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-3081b50272279893, NEEDS REVIEW). Nothing was added.
+12-which-dollar-which-date.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-d638f635f393f280, NEEDS REVIEW). Nothing was added.
+13-not-a-receipt.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-58c67c722177f0b4, NEEDS REVIEW). Nothing was added.
+14-coffee-shop-photographed-again.jpg	ALREADY RECORDED	This exact photo is already in the sheet (P-7330ce4e8bdd1315, NEEDS REVIEW). Nothing was added.
+Booked in the sheet so far
+
+61.89 CAD from 1 receipt
+37.30 EUR from 1 receipt
+452.40 GBP from 1 receipt
+2,420.00 JPY from 1 receipt
+148.35 USD from 3 receipts
+
+Waiting for a person: 7

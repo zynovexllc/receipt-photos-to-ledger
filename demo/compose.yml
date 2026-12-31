@@ -1,0 +1,73 @@
+# The demo: real n8n, plus two local stand-ins for the paid or private services. Start it with: sh demo.sh
+name: receipt-photos-demo
+x-node: &node
+  image: node:24.24.0-bookworm-slim
+  working_dir: /repo
+  volumes:
+    - ..:/repo:ro
+    - shared:/shared
+
+services:
+  # n8n only talks to Google over HTTPS, so the stand-in needs a certificate. A new one is made for every run.
+  certificate:
+    image: alpine/openssl:3.5.4
+    command: >-
+      req -x509 -newkey rsa:2048 -nodes -days 7 -subj /CN=sheets.googleapis.com
+      -addext subjectAltName=DNS:sheets.googleapis.com -keyout /shared/key.pem -out /shared/cert.pem
+    volumes: [shared:/shared]
+
+  # Fills in Settings and credentials with made-up values, and makes the copies with a check taken out.
+  prepare:
+    <<: *node
+    command: node demo/prepare.mjs
+
+  google-sheets:
+    <<: *node
+    command: node scripts/fake-google-sheets.mjs
+    environment: { TLS_KEY: /shared/key.pem, TLS_CERT: /shared/cert.pem }
+    networks: { default: { aliases: [sheets.googleapis.com] } }
+    depends_on: { certificate: { condition: service_completed_successfully } }
+    healthcheck: &health
+      test: [CMD, node, -e, "fetch('http://localhost:8080/__values').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 2s
+      retries: 30
+
+  ai:
+    <<: *node
+    command: node scripts/replay-ai.mjs
+    healthcheck:
+      <<: *health
+      test: [CMD, node, -e, "fetch('http://localhost:8090/__health').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:3.7.9
+    # The recorded AI answers belong to exact pictures. Another processor type could shrink a photo slightly differently.
+    platform: linux/amd64
+    entrypoint: [sh, /shared/start-n8n.sh]
+    environment:
+      NODE_EXTRA_CA_CERTS: /shared/cert.pem
+      N8N_CONCURRENCY_PRODUCTION_LIMIT: 1
+      N8N_DIAGNOSTICS_ENABLED: "false"
+      N8N_VERSION_NOTIFICATIONS_ENABLED: "false"
+      N8N_TEMPLATES_ENABLED: "false"
+    volumes: [shared:/shared]
+    depends_on:
+      prepare: { condition: service_completed_successfully }
+      google-sheets: { condition: service_healthy }
+      ai: { condition: service_healthy }
+    healthcheck:
+      test: [CMD-SHELL, "wget -q -O - http://localhost:5678/form/receipts | grep -q 'Send receipt photos'"]
+      interval: 3s
+      retries: 100
+
+  check:
+    <<: *node
+    command: node demo/run.mjs
+    user: ${DEMO_USER:-0:0}
+    volumes:
+      - ..:/repo:ro
+      - ../reports:/repo/reports
+    depends_on: { n8n: { condition: service_healthy } }
+
+volumes:
+  shared:

@@ -1,0 +1,20 @@
+name: test
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  demo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the demo on real n8n with local stand-ins
+        run: sh demo.sh
+      - name: Show the report
+        if: always()
+        run: cat reports/demo-report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: demo-report
+          path: reports/demo-report.md

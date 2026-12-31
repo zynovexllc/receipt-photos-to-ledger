@@ -1,0 +1,7 @@
+{
+  "about": "Made up, not from a live run. In the test 'one reading is wrong' these values replace part of the recorded FIRST answer. The second answer stays as recorded. The wrong tip and total still add up, so only the comparison of the two readings can notice.",
+  "photos": {
+    "01-coffee-shop-usd.jpg": { "date_printed": "12/13/2026", "date_iso": "2026-12-13" },
+    "07-restaurant-tip-usd.jpg": { "tip": 19.4, "total": 86.4 }
+  }
+}

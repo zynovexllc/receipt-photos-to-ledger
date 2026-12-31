@@ -1,0 +1,9 @@
+Done: 1 booked
+Photo	Result	Details
+07-restaurant-tip-usd.jpg	BOOKED	The Copper Ladle, 2026-12-20, 80.40 USD
+Booked in the sheet so far
+
+452.40 GBP from 1 receipt
+112.60 USD from 2 receipts
+
+Waiting for a person: 0

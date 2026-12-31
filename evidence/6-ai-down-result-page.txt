@@ -1,0 +1,9 @@
+Done: 1 send again
+Photo	Result	Details
+07-restaurant-tip-usd.jpg	SEND AGAIN	The AI service could not be reached. Please send this photo again
+Booked in the sheet so far
+
+452.40 GBP from 1 receipt
+32.20 USD from 1 receipt
+
+Waiting for a person: 1

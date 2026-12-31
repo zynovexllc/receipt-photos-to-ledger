@@ -1,0 +1,9 @@
+Done: 1 booked
+Photo	Result	Details
+03-uk-invoice-gbp.jpg	BOOKED	Harrow & Pike Print Ltd, 2026-12-14, 452.40 GBP
+Booked in the sheet so far
+
+452.40 GBP from 1 receipt
+32.20 USD from 1 receipt
+
+Waiting for a person: 0

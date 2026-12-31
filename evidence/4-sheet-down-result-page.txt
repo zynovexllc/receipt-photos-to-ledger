@@ -1,0 +1,8 @@
+Done: 1 not saved
+Photo	Result	Details
+03-uk-invoice-gbp.jpg	NOT SAVED	The Google Sheet could not be reached. Please send this photo again later. It will not be counted twice.
+Booked in the sheet so far
+
+32.20 USD from 1 receipt
+
+Waiting for a person: 0

@@ -1,0 +1,24 @@
+run,service,call,answer,reason,count
+11,azure_ai,chat.v1,200,,4
+11,google_sheets,grid.append,200,,1
+11,google_sheets,sheet.info,refused,call limit of this task reached,13
+11,google_sheets,sheet.info,200,,4
+11,google_sheets,values.get,refused,call limit of this task reached,1
+11,google_sheets,values.get,200,,3
+11,google_sheets,values.update,200,,1
+14,azure_ai,chat.v1,200,,28
+14,azure_ai,chat.v1,500,,1
+15,azure_ai,chat.v1,200,,28
+6,google_sheets,-,refused,this call is not on the list,1
+6,google_sheets,sheet.info,200,,14
+6,google_sheets,values.get,200,,15
+8,azure_ai,-,refused,at most 4000 output tokens,56
+8,google_sheets,grid.append,200,,14
+8,google_sheets,sheet.info,200,,29
+8,google_sheets,values.batchUpdate,200,,1
+8,google_sheets,values.get,200,,29
+8,google_sheets,values.update,200,,14
+9,azure_ai,chat.v1,200,,28
+9,google_sheets,sheet.info,200,,29
+9,google_sheets,values.batchUpdate,200,,15
+9,google_sheets,values.get,200,,29
