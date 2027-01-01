@@ -6,13 +6,17 @@
 
 Send in photos of receipts, invoices or expense forms. AI reads them, fixed rules check them, and each photo becomes one row in your Google Sheet. If something is blurry, missing or does not add up, the row is marked for a person. The workflow does not fill in guesses.
 
+![The form, the run in n8n and the sheet](docs/demo.gif)
+
+The full recording, 2 minutes, with English captions:
+
 https://github.com/user-attachments/assets/cfb6bc52-c985-4349-a1a1-49b33b8cddb9
 
-*69-second screen recording with English captions. Real n8n; the AI answers were recorded in a live run and are played back, and the sheet is a local stand-in for Google Sheets. [Video file](docs/receipt-photos-demo.mp4).*
+*A screen recording of the real workflow with live AI (`gpt-5.4-mini`) and a real Google Sheet. The sheet is shown in [a simple viewer](docs/recording/sheet-viewer.mjs) that reads it live. Only waiting time is cut and some parts run slightly faster. [Video file](docs/receipt-photos-demo.mp4).*
 
 It runs in [n8n](https://n8n.io), a tool for connecting apps. You import one file and fill in a few settings.
 
-![Upload page result](docs/result-page.png)
+![The ledger after six photos: three booked, three for a person](docs/ledger.png)
 
 ## Try it with one command
 
@@ -44,16 +48,20 @@ The top of the sheet shows the booked total for each currency and how many rows 
 1. Each photo gets a fingerprint. If that fingerprint is in the sheet already, it stops there.
 2. The AI reads the photo **twice**, with two different sets of questions. It is told to copy what is printed and to say when it cannot read something.
 3. Plain rules, not the AI, decide whether the row may be booked:
-   - both readings agree on date, merchant, total and currency;
-   - items + tax + tip and other charges − discount = printed total, when those numbers are on the photo;
+   - both readings agree on date, merchant, total and currency (a shop name printed in two scripts counts as one name);
+   - items + tax + tip and other charges − discount = printed total, when those numbers are on the photo. Tax that is already inside the prices is not added twice;
    - "$" is only accepted when the photo shows the country. A date such as 03/04/2026 is only accepted when the country, or your setting, says which part is the month.
 4. The row is saved and the totals at the top are refreshed.
 
 ![The workflow in n8n](docs/workflow.png)
 
+After a run, n8n shows every step that worked in green:
+
+![A finished run in n8n](docs/execution.png)
+
 ## Set it up (about six steps)
 
-You need n8n, a Google account and an account with an AI provider that offers the OpenAI "chat completions" format with pictures, such as OpenAI or Azure OpenAI. The AI provider charges for use. In our test one photo used about 3,500 tokens for both readings together.
+You need n8n, a Google account and an account with an AI provider that offers the OpenAI "chat completions" format with pictures, such as OpenAI or Azure OpenAI. The AI provider charges for use. In our test one photo used about 3,700 tokens for both readings together.
 
 1. **Start n8n.** Use your existing n8n, or run `docker compose up -d` in this folder and open <http://localhost:5678>.
 2. **Import the workflow.** In n8n: *Create workflow* → menu **⋯** → *Import from file* → `workflows/receipt-photos-to-ledger.json`.
@@ -71,7 +79,9 @@ You need n8n, a Google account and an account with an AI provider that offers th
 
 ## Everyday use
 
-- **Send photos:** open the form, choose one or more photos (JPG or PNG, one receipt per photo) and wait for the result page. Allow roughly 8 seconds per photo.
+- **Send photos:** open the form, choose one or more photos (JPG or PNG, one receipt per photo) and wait for the result page. Allow roughly 8 to 20 seconds per photo.
+
+  ![Result page](docs/result-page.png)
 - **Handle a review row:** look at the original, type the missing values and the amount into the row, and change the status to `BOOKED`. Delete the row if it is not needed. Keep your original photos: the sheet stores the file name, not the picture.
 - **Refresh the totals after editing by hand:** they refresh after every upload and every morning at 6. To do it at once, run "Set up or refresh the sheet".
 - Dates are saved as text in the form 2026-12-18, so they sort correctly in every country setting.
@@ -82,22 +92,28 @@ The "photos" are computer drawings with tilt, shadow, blur and noise. They are *
 
 | Part | How it was tested |
 |---|---|
-| AI reading | **Live**, with `gpt-5.4-mini` on Azure OpenAI. All 14 sample photos were read twice in two separate live runs with the shipped questions. |
-| Google Sheets | **Live** with an earlier version: 14 photos saved, then read back, and 14 photos sent again with nothing added. The final version ran against a **local stand-in** for Google Sheets, because our test account reached its call limit. |
-| Final version, all cases | The 14 photos, the same photos again, a lost reply, Google Sheets down and back, AI down and back. Here the AI answers were **played back** from the two live runs and Google Sheets was the local stand-in. `sh demo.sh` repeats all of this. |
+| The final version, live | **Live AI** (`gpt-5.4-mini` on Azure OpenAI) and a **real Google Sheet**: all 14 photos twice, each time into an empty sheet; the same 14 photos again; one save whose reply was lost; and one save that was refused once. The rows were read back from the sheet and compared with the originals. |
+| All cases, repeatable | `sh demo.sh`: the same uploads, plus Google Sheets down and back, and AI down and back. Here the AI answers of the two live runs are **played back**, and Google Sheets is a **local stand-in**. |
 | Do the tests notice mistakes? | Four copies of the workflow, each with a protection taken out, get the same tests. The tests have to report errors. For the copy without the two-readings check, two AI answers were [changed by hand](samples/made-up-misreadings.json), because no recorded answer had such a mistake. |
-| n8n | 3.7.9 for everything. 2.50.21 for import and a short run. |
+| n8n | 3.7.9 for everything. 2.50.21 only for import and a short run of an earlier version. |
 
-Results of the final version. Each number links to the report that the test wrote:
+Live results, real AI and real Google Sheet:
 
-- Live answers A: [14 of 14 as expected](reports/demo-report.md#steps). [7 booked, 7 for review](reports/demo-report.md#the-sheet-after-the-first-14-photos), and [all 5 totals equal the originals](reports/demo-report.md#totals-sheet-against-originals).
+- First full run: [14 of 14 as expected](evidence/1-first-upload-check.txt), 7 booked and 7 for review. All 5 totals equal the originals.
+- The same 14 photos again: [0 rows added](evidence/2-same-photos-again-check.txt), every row unchanged.
+- Second full run: [14 of 14 as expected](evidence/3-second-full-run-check.txt).
+- Reply lost after saving: [1 row, not 2](evidence/4-reply-lost-sheet.json). Save refused once: [saved on the second try, 1 row](evidence/5-save-refused-once-sheet.json).
+- An earlier live run sent the clear Japanese receipt [to review instead of booking it](evidence/0-before-the-fix-check.txt): its name is printed in two scripts and its tax is inside the prices. That was fixed before the runs above.
+
+Repeatable results, written by the test into its report:
+
+- [14 of 14 as expected](reports/demo-report.md#steps) with both sets of recorded answers, and [all 5 totals equal the originals](reports/demo-report.md#totals-sheet-against-originals).
 - The same 14 photos again: [0 rows added](reports/demo-report.md#the-same-14-photos-again).
-- Live answers B: [13 of 14 as expected](reports/demo-report.md#steps). The Japanese receipt went to review because one reading returned the shop name in Japanese and the other in English. Nothing was booked wrongly.
 - Broken copies: [4 of 4 were caught](reports/demo-report.md#do-the-tests-notice-a-broken-workflow). Without duplicate protection, three photos sent twice made 6 rows and doubled the totals. Without the two readings, or without the sum check, a wrong amount was booked.
 
-Screenshots and the results of the live runs are in [`evidence/`](evidence/README.md).
+Screenshots and the cells of the live runs are in [`evidence/`](evidence/README.md).
 
-**Not tested:** real camera photos, OpenAI's own service (only Azure OpenAI), the final version against live Google Sheets, uploads of more than 14 photos, PDF files (the form does not accept them), and the one-command demo on Windows or on a Mac (it was run on Linux).
+**Not tested:** real camera photos, OpenAI's own service (only Azure OpenAI), Google Sheets or the AI switched off for longer on the real services (only with the stand-ins), uploads of more than 14 photos, PDF files (the form does not accept them), and the one-command demo on Windows or on a Mac (it was run on Linux).
 
 ## Good to know
 
@@ -117,7 +133,8 @@ demo/        the one-command demo and the broken copies
 scripts/     build, sample maker, checker, and the two local stand-ins
 test/        tests of the rules
 reports/     the report of the last demo run, written by the demo
-evidence/    screenshots and results of the live and earlier runs
+evidence/    screenshots and results of the live runs
+docs/        pictures, the screen recording, and the scripts that made it
 ```
 
 `npm test` checks only the rules, in a second, and needs Node.js 20 or newer. GitHub runs `sh demo.sh` on an empty machine after every push. `npm run build` rebuilds the workflow after a change in `src/`. `node scripts/check-ledger.mjs values.json` compares a sheet with `samples/expected.json`.

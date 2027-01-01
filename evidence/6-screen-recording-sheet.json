@@ -1,0 +1,134 @@
+[
+ [
+  "Receipt ledger"
+ ],
+ [
+  "Totals as of",
+  "2027-01-01 04:38 UTC"
+ ],
+ [
+  "Waiting for a person",
+  "3"
+ ],
+ [
+  "Currency",
+  "Receipts booked",
+  "Total booked"
+ ],
+ [
+  "EUR",
+  "1",
+  "37.3"
+ ],
+ [
+  "USD",
+  "2",
+  "112.6"
+ ],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [
+  "Status",
+  "Date",
+  "Merchant",
+  "Amount",
+  "Currency",
+  "Tax",
+  "Type",
+  "Receipt no.",
+  "Why it needs review",
+  "File",
+  "Added",
+  "Photo ID"
+ ],
+ [
+  "BOOKED",
+  "2026-12-18",
+  "Blue Finch Coffee",
+  "32.2",
+  "USD",
+  "2.45",
+  "receipt",
+  "004817",
+  "",
+  "01-coffee-shop-usd.jpg",
+  "2027-01-01 04:36",
+  "P-edf360cba1687bb8"
+ ],
+ [
+  "BOOKED",
+  "2026-12-19",
+  "Café Morgenrot",
+  "37.3",
+  "EUR",
+  "3.29",
+  "receipt",
+  "20391",
+  "",
+  "02-berlin-cafe-eur.jpg",
+  "2027-01-01 04:36",
+  "P-62dd007d3cb5a528"
+ ],
+ [
+  "BOOKED",
+  "2026-12-20",
+  "The Copper Ladle",
+  "80.4",
+  "USD",
+  "",
+  "receipt",
+  "3316",
+  "",
+  "07-restaurant-tip-usd.jpg",
+  "2027-01-01 04:36",
+  "P-cbd53d61d4b52236"
+ ],
+ [
+  "NEEDS REVIEW",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "receipt",
+  "",
+  "The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read",
+  "08-too-blurry.jpg",
+  "2027-01-01 04:36",
+  "P-fda1fa2fbd75f2bd"
+ ],
+ [
+  "NEEDS REVIEW",
+  "2026-12-13",
+  "Riverbend Garden Center",
+  "",
+  "USD",
+  "",
+  "receipt",
+  "8841",
+  "The numbers do not add up: items, tax and extras come to 127.15, but the printed total is 172.15. Total as read: 172.15",
+  "10-numbers-do-not-add-up.jpg",
+  "2027-01-01 04:36",
+  "P-a80eb0faf65073c9"
+ ],
+ [
+  "NEEDS REVIEW",
+  "2026-12-18",
+  "Blue Finch Coffee",
+  "",
+  "USD",
+  "",
+  "receipt",
+  "004817",
+  "This looks like a receipt that is already booked (P-edf360cba1687bb8, file 01-coffee-shop-usd.jpg). Total as read: 32.20",
+  "14-coffee-shop-photographed-again.jpg",
+  "2027-01-01 04:37",
+  "P-7330ce4e8bdd1315"
+ ]
+]

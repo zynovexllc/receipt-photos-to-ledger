@@ -1,59 +1,79 @@
 1
-00:00:00,000 --> 00:00:04,910
-Receipt photos become checked rows in a spreadsheet.
+00:00:03,500 --> 00:00:08,509
+This n8n workflow turns receipt photos into checked rows in Google Sheets
 
 2
-00:00:04,960 --> 00:00:08,410
-Six photos: three are clear, three have a problem.
+00:00:08,509 --> 00:00:14,769
+Every photo gets a fingerprint, so the same photo is not saved twice
 
 3
-00:00:08,460 --> 00:00:12,910
-One is blurry, one does not add up, one is a second photo of the same receipt.
+00:00:14,769 --> 00:00:19,826
+AI reads each new photo twice
 
 4
-00:00:12,960 --> 00:00:17,950
-Choose the photos in a simple form. It works on a phone too.
+00:00:19,826 --> 00:00:23,403
+Fixed rules compare both readings and check that the numbers add up
 
 5
-00:00:18,000 --> 00:00:20,950
-Each photo is read twice and then checked. (Waiting time shortened)
+00:00:23,403 --> 00:00:28,153
+Each photo becomes one row in the sheet
 
 6
-00:00:21,000 --> 00:00:24,950
-Three are booked. Three need a person, each with the reason.
+00:00:28,153 --> 00:00:31,884
+The test photos: some are clear...
 
 7
-00:00:25,000 --> 00:00:28,830
-Nothing unclear is filled in by guessing.
+00:00:31,884 --> 00:00:35,346
+...one is too blurry to read...
 
 8
-00:00:28,880 --> 00:00:33,330
-The ledger: green rows are booked and counted.
+00:00:35,346 --> 00:00:41,144
+...and here 119.95 + 7.20 is not the printed total of 172.15
 
 9
-00:00:33,380 --> 00:00:37,830
-Yellow rows wait for a person. Their amount stays empty.
+00:00:41,144 --> 00:00:45,221
+The ledger is still empty (real Google Sheets, shown in a simple viewer)
 
 10
-00:00:37,880 --> 00:00:41,790
-Totals: 32.20 + 80.40 = 112.60 USD, and 37.30 EUR. Same as the receipts.
+00:00:45,221 --> 00:00:55,134
+Choose the photos in a simple form, on a phone or a computer
 
 11
-00:00:41,840 --> 00:00:46,823
-Now the same six photos are sent again by mistake.
+00:00:55,134 --> 00:00:57,346
+Send six photos. The AI is live. Waiting time is cut
 
 12
-00:00:46,880 --> 00:00:48,910
-The fingerprint of each photo is compared with the ledger.
+00:00:57,346 --> 00:01:04,894
+Three are booked. Three need a person, and each says why
 
 13
-00:00:48,960 --> 00:00:56,870
-All six are recognised. Nothing is added.
+00:01:04,894 --> 00:01:09,076
+Back in n8n: this is the run that the form just started
 
 14
-00:00:56,920 --> 00:01:01,790
-Still six rows, and the totals have not changed.
+00:01:09,076 --> 00:01:20,894
+Green means done: all six photos were read twice, checked and saved
 
 15
-00:01:01,840 --> 00:01:08,790
-The whole workflow in n8n. Import one file, fill in the settings, done.
+00:01:20,894 --> 00:01:25,307
+Clear receipts are booked: date, merchant, amount and currency
+
+16
+00:01:25,307 --> 00:01:28,461
+Each currency has its own total, from booked rows only
+
+17
+00:01:28,461 --> 00:01:34,576
+Unclear ones are marked for a person. The amount stays empty: no guessing
+
+18
+00:01:34,576 --> 00:01:45,776
+Now the same six photos are sent a second time
+
+19
+00:01:45,776 --> 00:01:51,106
+All six are recognised. Nothing is added
+
+20
+00:01:51,106 --> 00:01:57,976
+Still six rows, and the same totals
