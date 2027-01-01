@@ -10,7 +10,7 @@ Send in photos of receipts, invoices or expense forms. AI reads them, fixed rule
 
 The full recording, 2 minutes, with English captions:
 
-https://github.com/user-attachments/assets/cfb6bc52-c985-4349-a1a1-49b33b8cddb9
+https://github.com/user-attachments/assets/14d41225-772e-4fc8-b3d1-2b0d872f0cbb
 
 *A screen recording of the real workflow with live AI (`gpt-5.4-mini`) and a real Google Sheet. The sheet is shown in [a simple viewer](docs/recording/sheet-viewer.mjs) that reads it live. Only waiting time is cut and some parts run slightly faster. [Video file](docs/receipt-photos-demo.mp4).*
 
