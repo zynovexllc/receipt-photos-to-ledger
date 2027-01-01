@@ -2,9 +2,9 @@
 
 Written by `demo/run.mjs`. Do not edit: the next run of `sh demo.sh` replaces it.
 
-**PASSED** on 2026-12-31 19:20 UTC, in 106 seconds after n8n was ready.
+**PASSED** on 2027-01-01 04:10 UTC, in 104 seconds after n8n was ready.
 
-- 98 of 98 checks passed on the shipped workflow.
+- 99 of 99 checks passed on the shipped workflow.
 - 4 of 4 broken copies were caught by the tests.
 - Real: n8n (`docker.n8n.io/n8nio/n8n:3.7.9`) and the shipped workflow file.
 - Not real: Google Sheets is a local stand-in. The AI answers are played back; they were recorded from `gpt-5.4-mini` in live runs, except the made-up mistake in the test "one of the two readings is wrong".
@@ -17,7 +17,7 @@ Written by `demo/run.mjs`. Do not edit: the next run of `sh demo.sh` replaces it
 | Tests of the rules, without n8n |  | 2 of 2 | pass |
 | 14 photos, recorded AI answers A | 7 booked, 7 need review | 21 of 21 | pass |
 | The same 14 photos again | 14 already recorded | 23 of 23 | pass |
-| 14 photos, recorded AI answers B (the Japanese shop name was read in two languages, so it must go to review) | 6 booked, 8 need review | 20 of 20 | pass |
+| 14 photos, recorded AI answers B | 7 booked, 7 need review | 21 of 21 | pass |
 | Google Sheets saved the row, but its reply was lost | 1 booked | 5 of 5 | pass |
 | Google Sheets is down | 1 not saved | 3 of 3 | pass |
 | Google Sheets is back, same photo again | 1 booked | 4 of 4 | pass |
@@ -46,7 +46,7 @@ Written by `demo/run.mjs`. Do not edit: the next run of `sh demo.sh` replaces it
 | BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 | GBP |  | 03-uk-invoice-gbp.jpg |
 | BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 | CAD |  | 04-toronto-hardware-cad-sideways.jpg |
 | BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 | USD |  | 05-expense-form-usd.jpg |
-| BOOKED | 2026-12-21 | Midori Stationery | 2420 | JPY |  | 06-tokyo-stationery-jpy.jpg |
+| BOOKED | 2026-12-21 | みどり文具店 | 2420 | JPY |  | 06-tokyo-stationery-jpy.jpg |
 | BOOKED | 2026-12-20 | The Copper Ladle | 80.4 | USD |  | 07-restaurant-tip-usd.jpg |
 | NEEDS REVIEW |  |  |  |  | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read | 08-too-blurry.jpg |
 | NEEDS REVIEW | 2026-12-15 | Greenleaf Market |  |  | The currency is missing or cannot be read. The total is missing or cannot be read | 09-total-torn-off.jpg |
@@ -119,7 +119,7 @@ Total USD: sheet 172.15 from 1 receipts, originals none
 ### Tests of the rules, without n8n
 
 ```
-PASS  10 tests of the rules passed
+PASS  12 tests of the rules passed
 PASS  The workflow file is exactly what src/ builds
 ```
 
@@ -132,7 +132,7 @@ PASS  02-berlin-cafe-eur.jpg: BOOKED | 2026-12-19 | Café Morgenrot | 37.3 EUR
 PASS  03-uk-invoice-gbp.jpg: BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 GBP
 PASS  04-toronto-hardware-cad-sideways.jpg: BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 CAD
 PASS  05-expense-form-usd.jpg: BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 USD
-PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | Midori Stationery | 2420 JPY
+PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | みどり文具店 | 2420 JPY
 PASS  07-restaurant-tip-usd.jpg: BOOKED | 2026-12-20 | The Copper Ladle | 80.4 USD
 PASS  08-too-blurry.jpg: NEEDS REVIEW | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
 PASS  09-total-torn-off.jpg: NEEDS REVIEW | The currency is missing or cannot be read. The total is missing or cannot be read
@@ -160,7 +160,7 @@ PASS  02-berlin-cafe-eur.jpg: BOOKED | 2026-12-19 | Café Morgenrot | 37.3 EUR
 PASS  03-uk-invoice-gbp.jpg: BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 GBP
 PASS  04-toronto-hardware-cad-sideways.jpg: BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 CAD
 PASS  05-expense-form-usd.jpg: BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 USD
-PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | Midori Stationery | 2420 JPY
+PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | みどり文具店 | 2420 JPY
 PASS  07-restaurant-tip-usd.jpg: BOOKED | 2026-12-20 | The Copper Ladle | 80.4 USD
 PASS  08-too-blurry.jpg: NEEDS REVIEW | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
 PASS  09-total-torn-off.jpg: NEEDS REVIEW | The currency is missing or cannot be read. The total is missing or cannot be read
@@ -177,16 +177,16 @@ PASS  Total CAD: sheet 61.89 from 1 receipts, originals 61.89 from 1
 PASS  Total JPY: sheet 2420 from 1 receipts, originals 2420 from 1
 ```
 
-### 14 photos, recorded AI answers B (the Japanese shop name was read in two languages, so it must go to review)
+### 14 photos, recorded AI answers B
 
 ```
-PASS  Result page: 6 booked, 8 need review
+PASS  Result page: 7 booked, 7 need review
 PASS  01-coffee-shop-usd.jpg: BOOKED | 2026-12-18 | Blue Finch Coffee | 32.2 USD
 PASS  02-berlin-cafe-eur.jpg: BOOKED | 2026-12-19 | Café Morgenrot | 37.3 EUR
 PASS  03-uk-invoice-gbp.jpg: BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 GBP
 PASS  04-toronto-hardware-cad-sideways.jpg: BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 CAD
 PASS  05-expense-form-usd.jpg: BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 USD
-PASS  06-tokyo-stationery-jpy.jpg: NEEDS REVIEW | Two readings of the merchant disagree ("Midori Stationery" and "みどり文具店"). Total as read: 2420.00
+PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | みどり文具店 | 2420 JPY
 PASS  07-restaurant-tip-usd.jpg: BOOKED | 2026-12-20 | The Copper Ladle | 80.4 USD
 PASS  08-too-blurry.jpg: NEEDS REVIEW | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
 PASS  09-total-torn-off.jpg: NEEDS REVIEW | The currency is missing or cannot be read. The total is missing or cannot be read
@@ -200,6 +200,7 @@ PASS  Total USD: sheet 148.35 from 3 receipts, originals 148.35 from 3
 PASS  Total EUR: sheet 37.3 from 1 receipts, originals 37.3 from 1
 PASS  Total GBP: sheet 452.4 from 1 receipts, originals 452.4 from 1
 PASS  Total CAD: sheet 61.89 from 1 receipts, originals 61.89 from 1
+PASS  Total JPY: sheet 2420 from 1 receipts, originals 2420 from 1
 ```
 
 ### Google Sheets saved the row, but its reply was lost

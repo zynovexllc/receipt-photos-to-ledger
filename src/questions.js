@@ -11,6 +11,7 @@ Amounts are plain numbers with a dot for decimals: "1.234,50" is 1234.5.`;
 
 const shared = {
   merchant: nul('string', 'Business that was paid, as printed. On a receipt or invoice this is the business that issued it. On an expense claim form this is the name written after "Paid to", never the company whose form it is. If the name is printed in two scripts, copy the first one.'),
+  merchant_other_name: nul('string', 'The same business name printed a second time in another script or language, such as a Japanese name with an English name below it. Exactly as printed. Null if the name is printed in one script only.'),
   date_printed: nul('string', 'Transaction or issue date exactly as printed. Not a due date or delivery date.'),
   date_iso: nul('string', 'The same date as YYYY-MM-DD, or null if any part is not legible or not printed.'),
   currency_printed: nul('string', 'Currency sign or code exactly as printed, such as "$", "€", "CAD", "¥". Null if none is printed.'),

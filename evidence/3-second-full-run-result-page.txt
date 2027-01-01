@@ -1,11 +1,11 @@
-Done: 6 booked, 8 need review
+Done: 7 booked, 7 need review
 Photo	Result	Details
 01-coffee-shop-usd.jpg	BOOKED	Blue Finch Coffee, 2026-12-18, 32.20 USD
 02-berlin-cafe-eur.jpg	BOOKED	Café Morgenrot, 2026-12-19, 37.30 EUR
 03-uk-invoice-gbp.jpg	BOOKED	Harrow & Pike Print Ltd, 2026-12-14, 452.40 GBP
 04-toronto-hardware-cad-sideways.jpg	BOOKED	MAPLE & NAIL HARDWARE, 2026-12-11, 61.89 CAD
 05-expense-form-usd.jpg	BOOKED	Summit Parking Garage, 2026-12-09, 35.75 USD
-06-tokyo-stationery-jpy.jpg	NEEDS REVIEW	Two readings of the merchant disagree ("Midori Stationery" and "みどり文具店"). Total as read: 2420.00
+06-tokyo-stationery-jpy.jpg	BOOKED	みどり文具店, 2026-12-21, 2420.00 JPY
 07-restaurant-tip-usd.jpg	BOOKED	The Copper Ladle, 2026-12-20, 80.40 USD
 08-too-blurry.jpg	NEEDS REVIEW	The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
 09-total-torn-off.jpg	NEEDS REVIEW	The currency is missing or cannot be read. The total is missing or cannot be read
@@ -19,6 +19,7 @@ Booked in the sheet so far
 61.89 CAD from 1 receipt
 37.30 EUR from 1 receipt
 452.40 GBP from 1 receipt
+2,420.00 JPY from 1 receipt
 148.35 USD from 3 receipts
 
-Waiting for a person: 8
+Waiting for a person: 7

@@ -59,7 +59,7 @@ function readCurrency(r, country) {
   return { value: null, unclear: `"${r.currency_printed}" is used by more than one country, and the photo does not say which` };
 }
 
-const row = { date: null, merchant: null, total: null, currency: null, tax: null, number: null, type: '' };
+const row = { date: null, merchant: null, total: null, currency: null, tax: null, number: null, type: '', names: [] };
 
 if (!a || !b) {
   reasons.push('The AI gave no usable answer for this photo');
@@ -80,11 +80,13 @@ if (!a || !b) {
   else if (Date.parse(da.value) > Date.now() + 86400000) reasons.push(`The date ${da.value} is in the future`);
   else row.date = da.value;
 
-  const ma = plain(a.merchant);
-  const mb = plain(b.merchant);
-  if (!ma || !mb) reasons.push('The merchant name is missing or cannot be read');
+  // A name may be printed in two scripts, and each reading may pick another one first.
+  const namesOf = (r) => [r.merchant, r.merchant_other_name].map(plain).filter(Boolean);
+  const [na, nb] = [namesOf(a), namesOf(b)];
+  row.names = [...na, ...nb];
+  if (!plain(a.merchant) || !plain(b.merchant)) reasons.push('The merchant name is missing or cannot be read');
   else if (unclear('merchant')) reasons.push('The merchant name is hard to read');
-  else if (!ma.includes(mb) && !mb.includes(ma)) reasons.push(`Two readings of the merchant disagree ("${a.merchant}" and "${b.merchant}")`);
+  else if (!na.some((x) => nb.some((y) => x.includes(y) || y.includes(x)))) reasons.push(`Two readings of the merchant disagree ("${a.merchant}" and "${b.merchant}")`);
   else row.merchant = a.merchant.trim();
 
   const [ca, cb] = [readCurrency(a, country), readCurrency(b, country)];
@@ -104,8 +106,11 @@ if (!a || !b) {
   // The printed numbers have to add up to the printed total.
   if (row.total !== null) {
     if (a.hard_to_read.includes('items')) reasons.push('Some of the item prices are hard to read, so the total could not be checked');
-    const extra = (a.tip ?? 0) + (a.other_charges ?? 0) - Math.abs(a.discount ?? 0) + (a.prices_include_tax ? 0 : a.tax ?? 0);
     const items = a.items.length && a.items.every((i) => isNum(i.amount)) ? a.items.reduce((s, i) => s + i.amount, 0) : null;
+    const charges = (a.tip ?? 0) + (a.other_charges ?? 0) - Math.abs(a.discount ?? 0);
+    // No subtotal, and the items alone make the total: the printed tax is already inside the prices.
+    const taxInside = a.prices_include_tax || (!isNum(a.subtotal) && items !== null && same(items + charges, row.total));
+    const extra = charges + (taxInside ? 0 : a.tax ?? 0);
     if (a.items.length && items === null) reasons.push('An item has no readable price');
     if (items !== null && !same(items + extra, row.total)) {
       reasons.push(`The numbers do not add up: items, tax and extras come to ${money(items + extra)}, but the printed total is ${money(row.total)}`);
@@ -124,7 +129,7 @@ if (!a || !b) {
       if (String(r.Date).slice(0, 10) !== row.date) return false;
       const other = plain(r['Receipt no.']);
       if (other && row.number) return other === plain(row.number);
-      return plain(r.Merchant) === plain(row.merchant);
+      return row.names.includes(plain(r.Merchant));
     });
     if (twin) reasons.push(`This looks like a receipt that is already booked (${twin['Photo ID']}, file ${twin.File})`);
   }

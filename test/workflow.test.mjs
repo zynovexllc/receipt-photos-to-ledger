@@ -35,6 +35,17 @@ test('tax inside the prices, tip and discount are added up correctly', () => {
   assert.equal(check({ tip: 5, total: 37.2 }).Status, 'BOOKED');
   assert.equal(check({ discount: 3, total: 29.2 }).Status, 'BOOKED');
 });
+test('tax that is already in the prices is noticed from the numbers, but a subtotal taken for the total is not booked', () => {
+  assert.equal(check({ tax: 2.7, subtotal: null, total: 29.75 }).Status, 'BOOKED');
+  review(check({ total: 29.75 }), /do not add up/);
+});
+test('a shop name printed in two scripts counts as one name', () => {
+  const two = { merchant: 'みどり文具店', merchant_other_name: 'Midori Stationery' };
+  assert.equal(check(two, { merchant: 'Midori Stationery', merchant_other_name: 'みどり文具店' }).Status, 'BOOKED');
+  review(check(two, { merchant: 'Aoi Stationery', merchant_other_name: null }), /merchant disagree/);
+  const booked = { Status: 'BOOKED', Date: '2026-12-18', Merchant: 'Midori Stationery', Amount: 32.2, Currency: 'USD', 'Receipt no.': '', 'Photo ID': 'P-0', File: 'b.jpg' };
+  review(check(two, {}, [booked]), /already booked/);
+});
 test('numbers that do not add up go to review', () => review(check({ total: 42.2 }), /do not add up.*32\.20.*42\.20/));
 test('missing or unreadable fields go to review', () => {
   review(check({ total: null }), /total is missing/);

@@ -1,270 +1,270 @@
 {
- "about": "Answers of gpt-5.4-mini (Azure OpenAI) from a live run on 31 December 2026 (UTC). The key is the SHA-256 of the picture that was sent.",
+ "about": "Answers of gpt-5.4-mini (Azure OpenAI) from a live run on 1 January 2027 (UTC), with the shipped questions. The key is the SHA-256 of the picture that was sent.",
  "photos": {
   "9b89d6a9c2aeca85c481200ed888022d2a9137acfdc8c0b3bac21d012d848f11": {
    "file": "01-coffee-shop-usd.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740635,
+    "created": 1798775748,
     "usage": {
-     "total_tokens": 2001
+     "total_tokens": 2045
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Blue Finch Coffee\",\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"country\":\"US\",\"items\":[{\"description\":\"2 x Flat white\",\"amount\":9.5},{\"description\":\"1 x Banana bread\",\"amount\":4.25},{\"description\":\"1 x House beans 12oz\",\"amount\":16.0}],\"subtotal\":29.75,\"discount\":null,\"tax\":2.45,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Blue Finch Coffee\",\"merchant_other_name\":null,\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"country\":\"US\",\"items\":[{\"description\":\"2 x Flat white\",\"amount\":9.5},{\"description\":\"1 x Banana bread\",\"amount\":4.25},{\"description\":\"1 x House beans 12oz\",\"amount\":16.0}],\"subtotal\":29.75,\"discount\":null,\"tax\":2.45,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740638,
+    "created": 1798775751,
     "usage": {
-     "total_tokens": 1524
+     "total_tokens": 1574
     },
-    "content": "{\"merchant\":\"Blue Finch Coffee\",\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Blue Finch Coffee\",\"merchant_other_name\":null,\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"hard_to_read\":[]}"
    }
   },
   "e541c29756138fedcef7c5c51b9f98790636fd343bddc4093530ce47bb2ac11c": {
    "file": "02-berlin-cafe-eur.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740642,
+    "created": 1798775770,
     "usage": {
-     "total_tokens": 2056
+     "total_tokens": 2153
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Café Morgenrot\",\"date_printed\":\"19.12.2026 13:05\",\"date_iso\":\"2026-12-19\",\"currency_printed\":\"EUR\",\"receipt_number\":\"20391\",\"total\":37.3,\"country\":\"DE\",\"items\":[{\"description\":\"2 Tagessuppe\",\"amount\":13.8},{\"description\":\"1 Käsespätzle\",\"amount\":14.5},{\"description\":\"2 Apfelschorle 0,4\",\"amount\":9.0}],\"subtotal\":37.3,\"discount\":null,\"tax\":3.29,\"prices_include_tax\":true,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Café Morgenrot\",\"merchant_other_name\":null,\"date_printed\":\"19.12.2026\",\"date_iso\":\"2026-12-19\",\"currency_printed\":\"EUR\",\"receipt_number\":\"20391\",\"total\":37.3,\"country\":\"DE\",\"items\":[{\"description\":\"2 Tagessuppe\",\"amount\":13.8},{\"description\":\"1 Käsespätzle\",\"amount\":14.5},{\"description\":\"2 Apfelschorle 0,4\",\"amount\":9.0}],\"subtotal\":37.3,\"discount\":null,\"tax\":3.29,\"prices_include_tax\":true,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740647,
+    "created": 1798775774,
     "usage": {
-     "total_tokens": 1530
+     "total_tokens": 1578
     },
-    "content": "{\"merchant\":\"Café Morgenrot\",\"date_printed\":\"19.12.2026\",\"date_iso\":\"2026-12-19\",\"currency_printed\":\"EUR\",\"receipt_number\":\"20391\",\"total\":37.3,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Café Morgenrot\",\"merchant_other_name\":null,\"date_printed\":\"19.12.2026\",\"date_iso\":\"2026-12-19\",\"currency_printed\":\"EUR\",\"receipt_number\":\"20391\",\"total\":37.3,\"hard_to_read\":[]}"
    }
   },
   "f23aa92592a461d9772e003cb7329049be1044668e2f06d98d1e7c23b6112ce0": {
    "file": "03-uk-invoice-gbp.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740650,
+    "created": 1798775794,
     "usage": {
-     "total_tokens": 1994
+     "total_tokens": 2010
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"invoice\",\"merchant\":\"Harrow & Pike Print Ltd\",\"date_printed\":\"14 December 2026\",\"date_iso\":\"2026-12-14\",\"currency_printed\":\"£\",\"receipt_number\":\"HP-2026-1187\",\"total\":452.4,\"country\":\"GB\",\"items\":[{\"description\":\"A5 leaflets, full colour\",\"amount\":180},{\"description\":\"Roller banner 85 x 200 cm\",\"amount\":125},{\"description\":\"Artwork changes (hours)\",\"amount\":72}],\"subtotal\":377,\"discount\":null,\"tax\":75.4,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"invoice\",\"merchant\":\"Harrow & Pike Print Ltd\",\"merchant_other_name\":null,\"date_printed\":\"14 December 2026\",\"date_iso\":\"2026-12-14\",\"currency_printed\":\"£\",\"receipt_number\":\"HP-2026-1187\",\"total\":452.4,\"country\":\"GB\",\"items\":[{\"description\":\"A5 leaflets, full colour\",\"amount\":180.0},{\"description\":\"Roller banner 85 x 200 cm\",\"amount\":125.0},{\"description\":\"Artwork changes (hours)\",\"amount\":72.0}],\"subtotal\":377.0,\"discount\":null,\"tax\":75.4,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740654,
+    "created": 1798775797,
     "usage": {
-     "total_tokens": 1531
+     "total_tokens": 1585
     },
-    "content": "{\"merchant\":\"Harrow & Pike Print Ltd\",\"date_printed\":\"14 December 2026\",\"date_iso\":\"2026-12-14\",\"currency_printed\":\"£\",\"receipt_number\":\"HP-2026-1187\",\"total\":452.4,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Harrow & Pike Print Ltd\",\"merchant_other_name\":null,\"date_printed\":\"14 December 2026\",\"date_iso\":\"2026-12-14\",\"currency_printed\":\"£\",\"receipt_number\":\"HP-2026-1187\",\"total\":452.4,\"hard_to_read\":[]}"
    }
   },
   "eabf25a9686b09e3277c634bf24c22d7527ab21c09318a11767ab5eaca8b5640": {
    "file": "04-toronto-hardware-cad-sideways.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740657,
+    "created": 1798775817,
     "usage": {
-     "total_tokens": 2028
+     "total_tokens": 2064
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"MAPLE & NAIL HARDWARE\",\"date_printed\":\"2026-12-11 16:20\",\"date_iso\":\"2026-12-11\",\"currency_printed\":\"$\",\"receipt_number\":\"Trans# 77120-3\",\"total\":61.89,\"country\":\"CA\",\"items\":[{\"description\":\"WOOD SCREWS 200PK\",\"amount\":18.49},{\"description\":\"PAINT ROLLER KIT\",\"amount\":24.99},{\"description\":\"MASKING TAPE 3PK\",\"amount\":11.29}],\"subtotal\":54.77,\"discount\":null,\"tax\":7.12,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"MAPLE & NAIL HARDWARE\",\"merchant_other_name\":null,\"date_printed\":\"2026-12-11 16:20\",\"date_iso\":\"2026-12-11\",\"currency_printed\":\"$\",\"receipt_number\":\"Trans# 77120-3\",\"total\":61.89,\"country\":\"CA\",\"items\":[{\"description\":\"WOOD SCREWS 200PK\",\"amount\":18.49},{\"description\":\"PAINT ROLLER KIT\",\"amount\":24.99},{\"description\":\"MASKING TAPE 3PK\",\"amount\":11.29}],\"subtotal\":54.77,\"discount\":null,\"tax\":7.12,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740661,
+    "created": 1798775820,
     "usage": {
-     "total_tokens": 1539
+     "total_tokens": 1617
     },
-    "content": "{\"merchant\":\"MAPLE & NAIL HARDWARE\",\"date_printed\":\"2026-12-11 16:20\",\"date_iso\":\"2026-12-11\",\"currency_printed\":\"$\",\"receipt_number\":\"77120-3\",\"total\":61.89,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"MAPLE & NAIL HARDWARE\",\"merchant_other_name\":null,\"date_printed\":\"2026-12-11 16:20\",\"date_iso\":\"2026-12-11\",\"currency_printed\":\"$\",\"receipt_number\":\"Trans# 77120-3\",\"total\":61.89,\"hard_to_read\":[]}"
    }
   },
   "b8c4f12529088bf0cab8446d7428d3876727938ebfd8bd41f69b73414f4689cf": {
    "file": "05-expense-form-usd.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740664,
+    "created": 1798775839,
     "usage": {
-     "total_tokens": 1988
+     "total_tokens": 1947
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"form\",\"merchant\":\"Summit Parking Garage\",\"date_printed\":\"December 9, 2026\",\"date_iso\":\"2026-12-09\",\"currency_printed\":\"USD\",\"receipt_number\":\"EX-0352\",\"total\":35.75,\"country\":\"US\",\"items\":[{\"description\":\"Parking, client visit\",\"amount\":24},{\"description\":\"EV charging\",\"amount\":11.75}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"form\",\"merchant\":\"Summit Parking Garage\",\"merchant_other_name\":null,\"date_printed\":\"December 9, 2026\",\"date_iso\":\"2026-12-09\",\"currency_printed\":\"USD\",\"receipt_number\":\"EX-0352\",\"total\":35.75,\"country\":\"US\",\"items\":[{\"description\":\"Parking, client visit\",\"amount\":24},{\"description\":\"EV charging\",\"amount\":11.75}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740668,
+    "created": 1798775842,
     "usage": {
-     "total_tokens": 1543
+     "total_tokens": 1594
     },
-    "content": "{\"merchant\":\"Summit Parking Garage\",\"date_printed\":\"December 9, 2026\",\"date_iso\":\"2026-12-09\",\"currency_printed\":\"USD\",\"receipt_number\":\"EX-0352\",\"total\":35.75,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Summit Parking Garage\",\"merchant_other_name\":null,\"date_printed\":\"December 9, 2026\",\"date_iso\":\"2026-12-09\",\"currency_printed\":\"USD\",\"receipt_number\":\"EX-0352\",\"total\":35.75,\"hard_to_read\":[]}"
    }
   },
   "1c7c51f0c4878c72495305cef2f46f2123bd460dcc45d67423f47bcfd12f0561": {
    "file": "06-tokyo-stationery-jpy.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740671,
+    "created": 1798775862,
     "usage": {
-     "total_tokens": 2111
+     "total_tokens": 2312
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Midori Stationery\",\"date_printed\":\"2026年12月21日 15:33\",\"date_iso\":\"2026-12-21\",\"currency_printed\":\"¥\",\"receipt_number\":\"5508\",\"total\":2420,\"country\":\"JP\",\"items\":[{\"description\":\"ノート A5 x2\",\"amount\":660},{\"description\":\"万年筆インク\",\"amount\":1320},{\"description\":\"付箋セット\",\"amount\":440}],\"subtotal\":null,\"discount\":null,\"tax\":220,\"prices_include_tax\":true,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"みどり文具店\",\"merchant_other_name\":\"Midori Stationery\",\"date_printed\":\"2026年12月21日 15:33\",\"date_iso\":\"2026-12-21\",\"currency_printed\":\"¥\",\"receipt_number\":\"5508\",\"total\":2420,\"country\":\"JP\",\"items\":[{\"description\":\"ノート A5 x2\",\"amount\":660},{\"description\":\"万年筆インク\",\"amount\":1320},{\"description\":\"付箋セット\",\"amount\":440}],\"subtotal\":null,\"discount\":null,\"tax\":220,\"prices_include_tax\":true,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740675,
+    "created": 1798775866,
     "usage": {
-     "total_tokens": 1532
+     "total_tokens": 1671
     },
-    "content": "{\"merchant\":\"Midori Stationery\",\"date_printed\":\"2026年12月21日 15:33\",\"date_iso\":\"2026-12-21\",\"currency_printed\":\"¥\",\"receipt_number\":\"5508\",\"total\":2420,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"みどり文具店\",\"merchant_other_name\":\"Midori Stationery\",\"date_printed\":\"2026年12月21日 15:33\",\"date_iso\":\"2026-12-21\",\"currency_printed\":\"¥\",\"receipt_number\":\"レシートNo. 5508\",\"total\":2420,\"hard_to_read\":[]}"
    }
   },
   "098d14c32e7d48df3d926046b6676832bea04efdc4e869c43ba7d330da55adde": {
    "file": "07-restaurant-tip-usd.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740679,
+    "created": 1798775886,
     "usage": {
-     "total_tokens": 2121
+     "total_tokens": 2137
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"The Copper Ladle\",\"date_printed\":\"Dec 20, 2026 7:48 PM\",\"date_iso\":\"2026-12-20\",\"currency_printed\":\"$\",\"receipt_number\":\"Check 3316\",\"total\":80.4,\"country\":\"US\",\"items\":[{\"description\":\"Mushroom risotto\",\"amount\":22},{\"description\":\"Grilled salmon\",\"amount\":29},{\"description\":\"Sparkling water\",\"amount\":6},{\"description\":\"Lemon tart\",\"amount\":10}],\"subtotal\":67,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":13.4,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"The Copper Ladle\",\"merchant_other_name\":null,\"date_printed\":\"Dec 20, 2026\",\"date_iso\":\"2026-12-20\",\"currency_printed\":\"$\",\"receipt_number\":\"Check 3316\",\"total\":80.4,\"country\":\"US\",\"items\":[{\"description\":\"Mushroom risotto\",\"amount\":22.0},{\"description\":\"Grilled salmon\",\"amount\":29.0},{\"description\":\"Sparkling water\",\"amount\":6.0},{\"description\":\"Lemon tart\",\"amount\":10.0}],\"subtotal\":67.0,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":13.4,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740683,
+    "created": 1798775889,
     "usage": {
-     "total_tokens": 1525
+     "total_tokens": 1589
     },
-    "content": "{\"merchant\":\"The Copper Ladle\",\"date_printed\":\"Dec 20, 2026\",\"date_iso\":\"2026-12-20\",\"currency_printed\":\"$\",\"receipt_number\":\"Check 3316\",\"total\":80.4,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"The Copper Ladle\",\"merchant_other_name\":null,\"date_printed\":\"Dec 20, 2026\",\"date_iso\":\"2026-12-20\",\"currency_printed\":\"$\",\"receipt_number\":\"3316\",\"total\":80.4,\"hard_to_read\":[]}"
    }
   },
   "0338a8e6cf125984abb27957de4ae2f171ea019c23de356d71104ccbbe7d86df": {
    "file": "08-too-blurry.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740686,
+    "created": 1798775908,
     "usage": {
-     "total_tokens": 1909
+     "total_tokens": 1981
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"country\":null,\"items\":[],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[\"merchant\",\"date\",\"currency\",\"total\",\"tax\",\"items\"]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":null,\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"country\":null,\"items\":[],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[\"merchant\",\"date\",\"currency\",\"total\",\"tax\",\"items\"]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740688,
+    "created": 1798775911,
     "usage": {
-     "total_tokens": 1514
+     "total_tokens": 1582
     },
-    "content": "{\"merchant\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"hard_to_read\":[\"merchant\",\"date\",\"currency\",\"total\"]}"
+    "content": "{\"merchant\":null,\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"hard_to_read\":[\"merchant\",\"date\",\"currency\",\"total\"]}"
    }
   },
   "bcd51442f833894d38fd47be98dad97403da648d374b5c8ea4b1a61b8f3d5778": {
    "file": "09-total-torn-off.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740692,
+    "created": 1798775931,
     "usage": {
-     "total_tokens": 2182
+     "total_tokens": 2092
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Greenleaf Market\",\"date_printed\":\"12/15/2026 18:10\",\"date_iso\":\"2026-12-15\",\"currency_printed\":null,\"receipt_number\":\"550271\",\"total\":null,\"country\":\"US\",\"items\":[{\"description\":\"Apples 3 lb\",\"amount\":5.97},{\"description\":\"Olive oil 1 L\",\"amount\":13.49},{\"description\":\"Pasta x3\",\"amount\":5.67},{\"description\":\"Tomatoes\",\"amount\":4.3},{\"description\":\"Cheddar\",\"amount\":7.25},{\"description\":\"Bread\",\"amount\":4.99}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[\"total\"]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Greenleaf Market\",\"merchant_other_name\":null,\"date_printed\":\"12/15/2026\",\"date_iso\":\"2026-12-15\",\"currency_printed\":null,\"receipt_number\":\"550271\",\"total\":null,\"country\":\"US\",\"items\":[{\"description\":\"Apples 3 lb\",\"amount\":5.97},{\"description\":\"Olive oil 1 L\",\"amount\":13.49},{\"description\":\"Pasta x3\",\"amount\":5.67},{\"description\":\"Tomatoes\",\"amount\":4.3},{\"description\":\"Cheddar\",\"amount\":7.25},{\"description\":\"Bread\",\"amount\":4.99}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[\"total\"]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740696,
+    "created": 1798775934,
     "usage": {
-     "total_tokens": 1546
+     "total_tokens": 1633
     },
-    "content": "{\"merchant\":\"Greenleaf Market\",\"date_printed\":\"12/15/2026 18:10\",\"date_iso\":\"2026-12-15\",\"currency_printed\":null,\"receipt_number\":\"550271\",\"total\":null,\"hard_to_read\":[\"total\"]}"
+    "content": "{\"merchant\":\"Greenleaf Market\",\"merchant_other_name\":null,\"date_printed\":\"12/15/2026 18:10\",\"date_iso\":\"2026-12-15\",\"currency_printed\":null,\"receipt_number\":\"550271\",\"total\":null,\"hard_to_read\":[\"total\"]}"
    }
   },
   "896befc74ab34f6a4510da3ee257560479f46c6c199a1f872887f089873b7c35": {
    "file": "10-numbers-do-not-add-up.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740699,
+    "created": 1798775954,
     "usage": {
-     "total_tokens": 1995
+     "total_tokens": 2031
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Riverbend Garden Center\",\"date_printed\":\"12/13/2026\",\"date_iso\":\"2026-12-13\",\"currency_printed\":\"$\",\"receipt_number\":\"8841\",\"total\":172.15,\"country\":\"US\",\"items\":[{\"description\":\"Potting soil x4\",\"amount\":39.96},{\"description\":\"Terracotta pots x6\",\"amount\":45.00},{\"description\":\"Hose 50 ft\",\"amount\":34.99}],\"subtotal\":119.95,\"discount\":null,\"tax\":7.2,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Riverbend Garden Center\",\"merchant_other_name\":null,\"date_printed\":\"12/13/2026\",\"date_iso\":\"2026-12-13\",\"currency_printed\":\"$\",\"receipt_number\":\"8841\",\"total\":172.15,\"country\":\"US\",\"items\":[{\"description\":\"Potting soil x4\",\"amount\":39.96},{\"description\":\"Terracotta pots x6\",\"amount\":45.0},{\"description\":\"Hose 50 ft\",\"amount\":34.99}],\"subtotal\":119.95,\"discount\":null,\"tax\":7.2,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740702,
+    "created": 1798775957,
     "usage": {
-     "total_tokens": 1520
+     "total_tokens": 1566
     },
-    "content": "{\"merchant\":\"Riverbend Garden Center\",\"date_printed\":\"12/13/2026\",\"date_iso\":\"2026-12-13\",\"currency_printed\":\"$\",\"receipt_number\":\"8841\",\"total\":172.15,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Riverbend Garden Center\",\"merchant_other_name\":null,\"date_printed\":\"12/13/2026\",\"date_iso\":\"2026-12-13\",\"currency_printed\":\"$\",\"receipt_number\":\"8841\",\"total\":172.15,\"hard_to_read\":[]}"
    }
   },
   "6450ec11bb5e4cacae281f9bd92528dc7f04129ded2cc6070533ec20791176c5": {
    "file": "11-date-missing.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740706,
+    "created": 1798775968,
     "usage": {
-     "total_tokens": 2049
+     "total_tokens": 2000
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Bright Lane Dry Cleaning\",\"date_printed\":null,\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"Ticket 20877\",\"total\":48.5,\"country\":\"US\",\"items\":[{\"description\":\"2 x Suit\",\"amount\":31.0},{\"description\":\"5 x Shirt\",\"amount\":17.5}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Bright Lane Dry Cleaning\",\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"20877\",\"total\":48.5,\"country\":\"US\",\"items\":[{\"description\":\"2 x Suit\",\"amount\":31},{\"description\":\"5 x Shirt\",\"amount\":17.5}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[\"date\"]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740710,
+    "created": 1798775971,
     "usage": {
-     "total_tokens": 1497
+     "total_tokens": 1558
     },
-    "content": "{\"merchant\":\"Bright Lane Dry Cleaning\",\"date_printed\":null,\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"Ticket 20877\",\"total\":48.5,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Bright Lane Dry Cleaning\",\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"Ticket 20877\",\"total\":48.5,\"hard_to_read\":[\"date\"]}"
    }
   },
   "de9fca8bf4c6d0207208cc8f4965718cb3f6c68826d997923816a85c6936933f": {
    "file": "12-which-dollar-which-date.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740719,
+    "created": 1798775980,
     "usage": {
-     "total_tokens": 2242
+     "total_tokens": 2264
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"SUNNY SNACKS\",\"date_printed\":\"03/04/2026 11:15\",\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"1182\",\"total\":12.5,\"country\":null,\"items\":[{\"description\":\"Sandwich\",\"amount\":8.5},{\"description\":\"Juice\",\"amount\":4.0}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"SUNNY SNACKS\",\"merchant_other_name\":null,\"date_printed\":\"03/04/2026 11:15\",\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"No. 1182\",\"total\":12.5,\"country\":null,\"items\":[{\"description\":\"Sandwich\",\"amount\":8.5},{\"description\":\"Juice\",\"amount\":4.0}],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740725,
+    "created": 1798775984,
     "usage": {
-     "total_tokens": 1719
+     "total_tokens": 1636
     },
-    "content": "{\"merchant\":\"SUNNY SNACKS\",\"date_printed\":\"03/04/2026\",\"date_iso\":null,\"currency_printed\":\"$\",\"receipt_number\":\"1182\",\"total\":12.5,\"hard_to_read\":[\"date\"]}"
+    "content": "{\"merchant\":\"SUNNY SNACKS\",\"merchant_other_name\":null,\"date_printed\":\"03/04/2026 11:15\",\"date_iso\":\"2026-03-04\",\"currency_printed\":\"$\",\"receipt_number\":\"No. 1182\",\"total\":12.5,\"hard_to_read\":[]}"
    }
   },
   "3106733bd57eaa8fe9a1609c8a02b9af5c2d40a20f5a87868cabe39d6006cb59": {
    "file": "13-not-a-receipt.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740730,
+    "created": 1798775989,
     "usage": {
-     "total_tokens": 1844
+     "total_tokens": 1908
     },
-    "content": "{\"is_financial_document\":false,\"documents_in_photo\":0,\"document_type\":\"other\",\"merchant\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"country\":null,\"items\":[],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":false,\"documents_in_photo\":0,\"document_type\":\"other\",\"merchant\":null,\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"country\":null,\"items\":[],\"subtotal\":null,\"discount\":null,\"tax\":null,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740733,
+    "created": 1798775992,
     "usage": {
-     "total_tokens": 1495
+     "total_tokens": 1543
     },
-    "content": "{\"merchant\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":null,\"merchant_other_name\":null,\"date_printed\":null,\"date_iso\":null,\"currency_printed\":null,\"receipt_number\":null,\"total\":null,\"hard_to_read\":[]}"
    }
   },
   "d323c4eb3beafc74c99873214b32f6f583da52ffacbebb24b05c224bfd6f60e9": {
    "file": "14-coffee-shop-photographed-again.jpg",
    "first": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740736,
+    "created": 1798776003,
     "usage": {
-     "total_tokens": 1960
+     "total_tokens": 2042
     },
-    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Blue Finch Coffee\",\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"country\":\"US\",\"items\":[{\"description\":\"2 x Flat white\",\"amount\":9.5},{\"description\":\"1 x Banana bread\",\"amount\":4.25},{\"description\":\"1 x House beans 12oz\",\"amount\":16.0}],\"subtotal\":29.75,\"discount\":null,\"tax\":2.45,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
+    "content": "{\"is_financial_document\":true,\"documents_in_photo\":1,\"document_type\":\"receipt\",\"merchant\":\"Blue Finch Coffee\",\"merchant_other_name\":null,\"date_printed\":\"12/18/2026 08:42\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"country\":\"US\",\"items\":[{\"description\":\"2 x Flat white\",\"amount\":9.5},{\"description\":\"1 x Banana bread\",\"amount\":4.25},{\"description\":\"1 x House beans 12oz\",\"amount\":16.0}],\"subtotal\":29.75,\"discount\":null,\"tax\":2.45,\"prices_include_tax\":false,\"tip\":null,\"other_charges\":null,\"hard_to_read\":[]}"
    },
    "second": {
     "model": "gpt-5.4-mini-2026-03-17",
-    "created": 1798740739,
+    "created": 1798776005,
     "usage": {
-     "total_tokens": 1534
+     "total_tokens": 1576
     },
-    "content": "{\"merchant\":\"Blue Finch Coffee\",\"date_printed\":\"12/18/2026 08:42\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.2,\"hard_to_read\":[]}"
+    "content": "{\"merchant\":\"Blue Finch Coffee\",\"merchant_other_name\":null,\"date_printed\":\"12/18/2026\",\"date_iso\":\"2026-12-18\",\"currency_printed\":\"$\",\"receipt_number\":\"004817\",\"total\":32.20,\"hard_to_read\":[]}"
    }
   }
  }

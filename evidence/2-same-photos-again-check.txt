@@ -3,7 +3,7 @@ PASS  02-berlin-cafe-eur.jpg: BOOKED | 2026-12-19 | Café Morgenrot | 37.3 EUR
 PASS  03-uk-invoice-gbp.jpg: BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 GBP
 PASS  04-toronto-hardware-cad-sideways.jpg: BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 CAD
 PASS  05-expense-form-usd.jpg: BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 USD
-PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | Midori Stationery | 2420 JPY
+PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | みどり文具店 | 2420 JPY
 PASS  07-restaurant-tip-usd.jpg: BOOKED | 2026-12-20 | The Copper Ladle | 80.4 USD
 PASS  08-too-blurry.jpg: NEEDS REVIEW | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
 PASS  09-total-torn-off.jpg: NEEDS REVIEW | The currency is missing or cannot be read. The total is missing or cannot be read

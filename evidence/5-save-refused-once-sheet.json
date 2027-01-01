@@ -1,0 +1,60 @@
+[
+ [
+  "Receipt ledger"
+ ],
+ [
+  "Totals as of",
+  "2027-01-01 04:07 UTC"
+ ],
+ [
+  "Waiting for a person",
+  "0"
+ ],
+ [
+  "Currency",
+  "Receipts booked",
+  "Total booked"
+ ],
+ [
+  "GBP",
+  "1",
+  "452.4"
+ ],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [],
+ [
+  "Status",
+  "Date",
+  "Merchant",
+  "Amount",
+  "Currency",
+  "Tax",
+  "Type",
+  "Receipt no.",
+  "Why it needs review",
+  "File",
+  "Added",
+  "Photo ID"
+ ],
+ [
+  "BOOKED",
+  "2026-12-14",
+  "Harrow & Pike Print Ltd",
+  "452.4",
+  "GBP",
+  "75.4",
+  "invoice",
+  "HP-2026-1187",
+  "",
+  "03-uk-invoice-gbp.jpg",
+  "2027-01-01 04:06",
+  "P-2a74ef18bb1e8068"
+ ]
+]

@@ -1,0 +1,22 @@
+PASS  01-coffee-shop-usd.jpg: BOOKED | 2026-12-18 | Blue Finch Coffee | 32.2 USD
+PASS  02-berlin-cafe-eur.jpg: BOOKED | 2026-12-19 | Café Morgenrot | 37.3 EUR
+PASS  03-uk-invoice-gbp.jpg: BOOKED | 2026-12-14 | Harrow & Pike Print Ltd | 452.4 GBP
+PASS  04-toronto-hardware-cad-sideways.jpg: BOOKED | 2026-12-11 | MAPLE & NAIL HARDWARE | 61.89 CAD
+PASS  05-expense-form-usd.jpg: BOOKED | 2026-12-09 | Summit Parking Garage | 35.75 USD
+PASS  06-tokyo-stationery-jpy.jpg: BOOKED | 2026-12-21 | みどり文具店 | 2420 JPY
+PASS  07-restaurant-tip-usd.jpg: BOOKED | 2026-12-20 | The Copper Ladle | 80.4 USD
+PASS  08-too-blurry.jpg: NEEDS REVIEW | The date is missing or cannot be read. The merchant name is missing or cannot be read. The currency is missing or cannot be read. The total is missing or cannot be read
+PASS  09-total-torn-off.jpg: NEEDS REVIEW | The currency is missing or cannot be read. The total is missing or cannot be read
+PASS  10-numbers-do-not-add-up.jpg: NEEDS REVIEW | The numbers do not add up: items, tax and extras come to 127.15, but the printed total is 172.15. Total as read: 172.15
+PASS  11-date-missing.jpg: NEEDS REVIEW | The date is missing or cannot be read. Total as read: 48.50
+PASS  12-which-dollar-which-date.jpg: NEEDS REVIEW | The date "03/04/2026 11:15" could be day/month or month/day. "$" is used by more than one country, and the photo does not say which. Total as read: 12.50
+PASS  13-not-a-receipt.jpg: NEEDS REVIEW | This does not look like a receipt, invoice or expense form
+PASS  14-coffee-shop-photographed-again.jpg: NEEDS REVIEW | This looks like a receipt that is already booked (P-edf360cba1687bb8, file 01-coffee-shop-usd.jpg). Total as read: 32.20
+PASS  14 rows for 14 different photos
+PASS  Total USD: sheet 148.35 from 3 receipts, originals 148.35 from 3
+PASS  Total EUR: sheet 37.3 from 1 receipts, originals 37.3 from 1
+PASS  Total GBP: sheet 452.4 from 1 receipts, originals 452.4 from 1
+PASS  Total CAD: sheet 61.89 from 1 receipts, originals 61.89 from 1
+PASS  Total JPY: sheet 2420 from 1 receipts, originals 2420 from 1
+
+All checks passed
