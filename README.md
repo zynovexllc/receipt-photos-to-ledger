@@ -6,11 +6,13 @@
 
 Send in photos of receipts, invoices or expense forms. AI reads them, fixed rules check them, and each photo becomes one row in your Google Sheet. If something is blurry, missing or does not add up, the row is marked for a person. The workflow does not fill in guesses.
 
+https://github.com/user-attachments/assets/cfb6bc52-c985-4349-a1a1-49b33b8cddb9
+
+*69-second screen recording with English captions. Real n8n; the AI answers were recorded in a live run and are played back, and the sheet is a local stand-in for Google Sheets. [Video file](docs/receipt-photos-demo.mp4).*
+
 It runs in [n8n](https://n8n.io), a tool for connecting apps. You import one file and fill in a few settings.
 
 ![Upload page result](docs/result-page.png)
-
-A short video with English subtitles: [`docs/receipt-photos-demo.mp4`](docs/receipt-photos-demo.mp4).
 
 ## Try it with one command
 
